@@ -1,0 +1,18 @@
+Frank Wilson
+Email: frank.wilson@email.com
+Phone: (555) 123-4567
+
+OBJECTIVE
+Junior Data Analyst looking to grow into a Data Science role. 1 year of professional experience.
+
+EXPERIENCE
+Junior Data Analyst – Tech Startups Inc.       2023 – Present
+- Performed basic data cleaning using Excel and Python.
+- Created dashboards in Tableau for marketing teams.
+- Asssisted in SQL query optimization.
+
+EDUCATION
+Bachelor of Science in Mathematics – State University, 2022
+
+SKILLS
+Python, SQL, Excel, Tableau, Communication.

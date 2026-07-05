@@ -1,0 +1,22 @@
+Bob Martinez
+Email: bob.martinez@email.com
+
+OBJECTIVE
+Aspiring Data Scientist looking to transition from software engineering into ML.
+
+EXPERIENCE
+Backend Software Engineer – StartupXYZ               2021 – Present
+- Built REST APIs using Node.js and Python Flask
+- Managed PostgreSQL and MongoDB databases
+- Worked with Docker for containerisation and Jenkins for CI/CD
+
+EDUCATION
+Bachelor of Science in Computer Science – State University, 2021
+
+SKILLS
+Python, JavaScript, Node.js, Flask, SQL, MongoDB, PostgreSQL,
+Docker, Jenkins, REST, HTML, CSS, teamwork, communication
+
+PROJECTS
+- Sentiment Analysis toy project using scikit-learn and NLTK (personal GitHub)
+- Built a recommendation system prototype with pandas and numpy

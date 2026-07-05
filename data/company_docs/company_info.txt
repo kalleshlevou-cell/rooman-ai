@@ -1,0 +1,15 @@
+# Rooman Project Company Overview
+
+## Mission
+Our mission is to build the most advanced AI agent workspace in the world.
+
+## History
+Founded in 2024, Rooman Project started as a small research lab focused on agentic workflows.
+
+## Office Locations
+- HQ: San Francisco, CA
+- R&D: London, UK
+- Support: Bangalore, India
+
+## Security Protocols
+All sensitive data must be encrypted at rest and in transit. Employees must use MFA for all corporate accounts.

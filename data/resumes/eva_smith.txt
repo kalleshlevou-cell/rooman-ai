@@ -1,0 +1,20 @@
+Eva Smith
+Email: eva.smith@email.com
+
+OBJECTIVE
+Recent graduate seeking entry-level data analyst or junior data scientist role.
+
+EDUCATION
+Bachelor of Science in Data Science – City College, 2024
+
+EXPERIENCE
+Data Analyst Intern – RetailCo                    2023 – 2024
+- Created dashboards and reports using SQL and Excel
+- Basic Python scripting for data cleaning with pandas
+
+SKILLS
+Python, SQL, pandas, Excel, communication, teamwork
+
+PROJECTS
+- Built a movie recommendation system for a college project using scikit-learn
+- Completed Coursera Machine Learning Specialisation (Andrew Ng)

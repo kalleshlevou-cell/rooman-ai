@@ -1,0 +1,27 @@
+David Okafor
+Email: david.okafor@email.com
+
+SUMMARY
+PhD researcher transitioning to industry. 3 years of NLP research experience
+with strong publications in text classification and summarisation.
+
+EXPERIENCE
+Research Scientist (PhD) – University NLP Lab       2021 – Present
+- Published 4 papers on NLP and natural language processing
+- Implemented deep learning models in PyTorch for text tasks
+- Conducted statistical analysis with R and Python
+
+Teaching Assistant – Data Science Course             2020 – 2021
+
+EDUCATION
+PhD in Computer Science (NLP focus) – Top University, expected 2025
+Bachelor of Science in Mathematics – 2020
+
+SKILLS
+Python, PyTorch, NLP, natural language processing, machine learning,
+deep learning, scikit-learn, pandas, numpy, R, statistics, SQL,
+communication, teamwork, problem solving
+
+PROJECTS
+- Built a text summarisation system using transformer models (PyTorch + HuggingFace)
+- Developed NLP pipeline for biomedical text mining

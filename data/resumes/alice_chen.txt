@@ -1,0 +1,28 @@
+Alice Chen
+Email: alice.chen@email.com | LinkedIn: linkedin.com/in/alicechen
+
+SUMMARY
+Senior Data Scientist with 6 years of experience building production ML systems.
+Expert in Python, PyTorch, NLP, and cloud deployments.
+
+EXPERIENCE
+Senior Data Scientist – DataDriven Inc.          2020 – Present
+- Built NLP models for document classification using PyTorch and Transformers
+- Deployed models on AWS using Docker and CI/CD pipelines via GitHub Actions
+- Led a team of 3 junior data scientists (agile/scrum environment)
+
+Data Scientist – Analytics Labs               2018 – 2020
+- Developed recommendation systems with scikit-learn and Pandas
+- Ran SQL queries on PostgreSQL data warehouses for feature engineering
+- Collaborated with product and engineering teams
+
+EDUCATION
+Master of Science in Computer Science – Stanford University, 2018
+
+SKILLS
+Python, PyTorch, TensorFlow, scikit-learn, NLP, natural language processing,
+deep learning, machine learning, AWS, Docker, SQL, pandas, numpy,
+CI/CD, GitHub Actions, PostgreSQL, communication, teamwork, agile, scrum
+
+CERTIFICATIONS
+AWS Certified Machine Learning Specialty, 2021

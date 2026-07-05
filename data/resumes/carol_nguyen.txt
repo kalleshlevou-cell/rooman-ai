@@ -1,0 +1,27 @@
+Carol Nguyen
+Email: carol.nguyen@email.com
+
+SUMMARY
+Machine Learning Engineer with 5 years of experience in computer vision
+and deep learning. Strong background in cloud-native ML deployments.
+
+EXPERIENCE
+ML Engineer – VisionAI Corp                        2019 – Present
+- Designed and trained deep learning models for computer vision tasks (PyTorch)
+- Deployed models on GCP using Kubernetes and Docker
+- Implemented data analysis pipelines with Python, Pandas, and SQL
+- Collaborated in agile/scrum teams with engineering and product
+
+Data Analyst – Finance Co.                         2018 – 2019
+- Analysed large datasets using SQL and Python
+
+EDUCATION
+Master of Science in Statistics – MIT, 2018
+
+SKILLS
+Python, PyTorch, TensorFlow, deep learning, computer vision, machine learning,
+scikit-learn, pandas, numpy, GCP, Docker, Kubernetes, SQL, data analysis,
+agile, scrum, communication, leadership
+
+PROJECTS
+- Open source contributions to computer vision benchmarking tools

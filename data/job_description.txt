@@ -1,0 +1,26 @@
+Job Title: Senior Data Scientist
+
+Company: TechCorp Analytics
+
+About the Role:
+We are looking for a Senior Data Scientist with 4+ years of experience to join our
+AI/ML team. You will build and deploy machine learning models that drive business
+decisions across product, marketing, and operations.
+
+Responsibilities:
+- Design and implement machine learning and deep learning solutions end-to-end
+- Collaborate with engineering to deploy models to production using Docker and AWS
+- Perform data analysis using Python, Pandas, and SQL
+- Communicate findings to non-technical stakeholders
+- Mentor junior data scientists
+
+Requirements:
+- Bachelor's or Master's degree in Computer Science, Statistics, or related field
+- 4+ years of experience in data science or machine learning
+- Proficiency in Python, Scikit-learn, TensorFlow or PyTorch
+- Strong SQL and data analysis skills
+- Experience with NLP or computer vision is a plus
+- Familiarity with cloud platforms: AWS, GCP, or Azure
+- Experience with Docker and CI/CD pipelines
+- Strong communication and teamwork skills
+- Agile/Scrum experience preferred
